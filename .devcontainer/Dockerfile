@@ -3,7 +3,7 @@
 # malicious dependency can't reach cloud or GitHub sessions.
 # The tag's Node version equals .node-version, which CI uses (a unit test checks). Dependabot
 # bumps the tag and digest; bump .node-version in the same pull request.
-FROM node:24.21.0-bookworm-slim@sha256:0e0ff40c39bc087845bfb27465a0df4ea419520094bc35842ff83dd8cbe6f9b6
+FROM node:24.23.0-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f
 
 # Must equal @playwright/test in package.json (a unit test checks).
 ARG PLAYWRIGHT_VERSION=1.63.0
